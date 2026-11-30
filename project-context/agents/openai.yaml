@@ -1,0 +1,4 @@
+interface:
+  display_name: "プロジェクト把握"
+  short_description: "参画者が最初の変更に進めるよう、目的と開発手順を根拠付きで案内する"
+  default_prompt: "$project-context で、このプロジェクトに参画した人が最初の修正をテストするまでの道筋を整理して。"

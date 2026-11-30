@@ -1,0 +1,4 @@
+interface:
+  display_name: "Work Manager"
+  short_description: "始業・終業や割り込み時に、約束と期限を照合して次の仕事を決める"
+  default_prompt: "$work-manager で、前回の終業後の変化と残っている対応から、今日最初に進める仕事を教えて。"

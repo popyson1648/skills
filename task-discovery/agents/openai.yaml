@@ -1,0 +1,4 @@
+interface:
+  display_name: "Task Discovery"
+  short_description: "未対応の依頼と担当作業に影響する変化を、根拠と次の行動に結び付ける"
+  default_prompt: "$task-discovery で、自分宛ての未対応依頼と、担当中の作業に影響しそうな決定や議論を調べて。"

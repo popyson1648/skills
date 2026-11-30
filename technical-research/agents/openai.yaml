@@ -1,0 +1,4 @@
+interface:
+  display_name: "技術調査"
+  short_description: "対象バージョンの資料や実装を調べ、技術的な疑問を検証して答える"
+  default_prompt: "$technical-research で、このAPIの既定動作をプロジェクトが使うバージョンで確かめて。"

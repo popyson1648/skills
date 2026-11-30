@@ -1,0 +1,4 @@
+interface:
+  display_name: "プルリクエスト管理"
+  short_description: "提出する差分、レビュー指摘、CIを照合し、PRの準備と更新を進める"
+  default_prompt: "$pull-request-manager を使い、このPRの最新コミットについて未対応の指摘とマージ条件を確認してください。"

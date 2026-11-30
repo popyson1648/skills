@@ -1,0 +1,4 @@
+interface:
+  display_name: "Work Journal"
+  short_description: "実装以外の貢献も記録し、本人の役割と根拠から上司や職歴向けの成果を取り出す"
+  default_prompt: "$work-journal で、今週の実装・レビュー・支援について、自分の貢献と確認できた結果を私用の日誌にまとめて。"

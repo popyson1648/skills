@@ -1,0 +1,3 @@
+interface:
+  display_name: "コードと設計の構造理解"
+  short_description: "コードや設計を役割と流れで読み解き、先頭のSVGと階層的な解説で示す"

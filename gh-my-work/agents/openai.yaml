@@ -1,0 +1,4 @@
+interface:
+  display_name: "自分に関係する Issue・PR"
+  short_description: "GitHub の Issue・PR から、自分の対応と相手待ちを根拠付きで整理"
+  default_prompt: "$gh-my-work で、このリポジトリの自分に関係する Issue と PR をまとめて。"

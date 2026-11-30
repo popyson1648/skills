@@ -1,0 +1,4 @@
+interface:
+  display_name: "コードレビュー"
+  short_description: "呼び出し元と差分を照合し、発生条件と影響が分かる指摘を返す"
+  default_prompt: "$code-review を使い、この差分で既存の使い方が壊れる箇所を重要度順にレビューしてください。"

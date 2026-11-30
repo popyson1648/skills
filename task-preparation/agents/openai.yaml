@@ -1,0 +1,4 @@
+interface:
+  display_name: "タスクの着手準備"
+  short_description: "変更依頼を既存実装と照合し、受入条件と着手できる作業に分ける"
+  default_prompt: "$task-preparation で、このIssueの受入条件、関連する実装とテスト、最初に取りかかる作業を整理して。"

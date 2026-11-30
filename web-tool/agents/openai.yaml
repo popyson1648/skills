@@ -1,0 +1,3 @@
+interface:
+  display_name: "ウェブツール"
+  short_description: "ウェブツールの設計・実装・改善を行い、実際のブラウザーで検証する"

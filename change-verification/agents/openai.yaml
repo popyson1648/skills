@@ -1,0 +1,4 @@
+interface:
+  display_name: "変更の検証"
+  short_description: "受入条件と既存の振る舞いを照合し、変更前後の検証結果を示す"
+  default_prompt: "$change-verification を使い、この変更の受入条件と回帰の有無を実際に確かめてください。"

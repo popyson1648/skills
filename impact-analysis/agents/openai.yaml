@@ -1,0 +1,4 @@
+interface:
+  display_name: "変更の影響分析"
+  short_description: "変更が利用者や保存データに伝わる経路をたどり、修正と検証を絞る"
+  default_prompt: "$impact-analysis で、この変更が旧データと既存の利用側に与える影響、必要な検証を調べて。"

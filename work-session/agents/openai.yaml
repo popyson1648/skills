@@ -1,0 +1,4 @@
+interface:
+  display_name: "Work Session"
+  short_description: "変更の所在と検証結果を残し、中断した作業を同じ端末や別の端末で再開する"
+  default_prompt: "$work-session で、この作業を中断するので、次に同じ検証から再開できるよう記録して。"

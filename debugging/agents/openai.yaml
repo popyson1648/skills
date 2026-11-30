@@ -1,0 +1,4 @@
+interface:
+  display_name: "不具合の原因調査"
+  short_description: "機能の不具合を再現し、観測をもとに原因と次の検証を絞り込む"
+  default_prompt: "$debugging を使い、このテストが手元だけで失敗する原因と根拠を調べてください。"

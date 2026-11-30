@@ -1,0 +1,4 @@
+interface:
+  display_name: "業務手順の改善"
+  short_description: "手戻りや繰り返しの原因を調べ、改善に見合う効果を同じ基準で測る"
+  default_prompt: "$workflow-optimization で、この作業記録から確認に時間がかかる原因を探し、小さく試せる改善を提案して。"

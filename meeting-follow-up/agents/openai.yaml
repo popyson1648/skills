@@ -1,0 +1,4 @@
+interface:
+  display_name: "Meeting Follow-up"
+  short_description: "会議前の判断材料を揃え、会議後は確定した約束を既存タスクに反映する"
+  default_prompt: "$meeting-follow-up で、この議事録から自分が引き受けた作業を照合し、許可された管理先に反映して。"

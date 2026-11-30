@@ -1,0 +1,4 @@
+interface:
+  display_name: "設計判断"
+  short_description: "設計案を同じ条件で比べ、採用理由と判断を見直す条件を示す"
+  default_prompt: "$design-decision で、既存機能を拡張する案と別に実装する案を比較し、推奨とその条件を示して。"
