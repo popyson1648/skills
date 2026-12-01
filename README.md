@@ -1,35 +1,91 @@
-# 業務スキル集
+# Codex 業務スキル早見表
 
-Codexで、日々の予定整理から開発、レビュー、引き継ぎまで進めるためのスキル集です。やりたいことをそのまま伝えるか、使うスキルが決まっていればチャットで `$スキル名` を指定します。表にあるリンクを開くと、各スキルの用途と手順を確認できます。
+やりたいことの行を見つけて、右列の `$スキル名` を依頼の先頭に付けます。たとえば `$code-review この差分を見て` と入力します。リンク先には各スキルの詳しい手順があります。
 
-## やりたいことから探す
+- [日々の仕事](#日々の仕事)
+- [作業環境・新規参画](#作業環境新規参画)
+- [着手・不具合・PR](#着手不具合pr)
+- [技術調査・設計判断](#技術調査設計判断)
+- [連絡・文書](#連絡文書)
+- [業務改善・Webツール](#業務改善webツール)
+- [スキルの作成・評価](#スキルの作成評価)
 
-| やりたいこと | 最初に使うスキルと依頼例 |
+## 日々の仕事
+
+| やりたいこと | 呼ぶスキル |
 |---|---|
-| 今日の仕事を回す | [`$work-manager`](daily-work/work-manager/SKILL.md)「今日まず何をやるべきか、昨日からの変更も見て決めて」 |
-| 新しい案件やPCで作業を始める | 案件を理解するなら [`$project-context`](setup/project-context/SKILL.md)「この案件の目的と、最初に動かすものを教えて」。端末やツールを整えるなら [`$environment-manager`](setup/environment-manager/SKILL.md) を使う。 |
-| 変更を仕上げる | 着手前なら [`$task-preparation`](changes/task-preparation/SKILL.md)「このIssueの作業範囲と完了条件を整理して」。修正済みなら [`$change-verification`](changes/change-verification/SKILL.md)「受入条件と回帰を確かめて」。 |
-| 技術的な疑問を解く | [`$technical-research`](technical-decisions/technical-research/SKILL.md)「今の版でこの設定がどう効くか調べて」。案が複数あり、選びたいときは [`$design-decision`](technical-decisions/design-decision/SKILL.md) を使う。 |
-| 人に伝える・文書に残す | [`$technical-communication`](sharing/technical-communication/SKILL.md)「担当者に判断を頼む文面を作って」。後から繰り返し使う手順書は [`$technical-documentation`](sharing/technical-documentation/SKILL.md) で更新する。 |
-| 繰り返しの仕事を楽にする | [`$workflow-optimization`](improvement/workflow-optimization/SKILL.md)「毎回の転記を減らしたい。今の作業記録から改善案を出して」。画面を作る、直す依頼は [`$web-tool`](improvement/web-tool/SKILL.md) を使う。 |
-| スキルを作る・直す・評価する | [`$design-agent-skill`](skill-authoring/design-agent-skill/SKILL.md)「この手順をスキルにして、実際の成果で評価できるようにして」。 |
+| 朝、昨日からの変更を見て、まず何をやるか決めたい | [`$work-manager`](daily-work/work-manager/SKILL.md) |
+| 割り込みが来たので、今日の優先順位を見直したい | [`$work-manager`](daily-work/work-manager/SKILL.md) |
+| 自分宛ての依頼、未回答のレビュー、担当に関わる仕様変更を拾いたい | [`$task-discovery`](daily-work/task-discovery/SKILL.md) |
+| 次の会議に向けて、前回の約束・未決事項・判断材料を揃えたい | [`$meeting-follow-up`](daily-work/meeting-follow-up/SKILL.md) |
+| 会議で決まった作業を既存タスクと照合し、確定分を登録・更新したい | [`$meeting-follow-up`](daily-work/meeting-follow-up/SKILL.md) |
+| いまの変更や検証結果を残して別件に移りたい。前の続きに戻りたい | [`$work-session`](daily-work/work-session/SKILL.md) |
+| 終業時に残件と明日の最初の仕事を整理したい | [`$work-manager`](daily-work/work-manager/SKILL.md) |
+| 今日の貢献を日誌に残したい。週の振り返りや職務経歴書用に実績を拾いたい | [`$work-journal`](daily-work/work-journal/SKILL.md) |
 
-複数の工程がある場合は、最後に何を受け取りたいかまで伝えます。たとえば「会議で確定した変更を整理し、進行中のPRと受入条件への影響を見て。必要な変更の案までほしい」なら、会議の整理に `meeting-follow-up`、PRへの影響確認に `impact-analysis` を使えます。実ファイルへの反映やPRの作成まで頼む場合は、その操作と対象も伝えてください。
+## 作業環境・新規参画
 
-## フォルダー別一覧
-
-| フォルダー | スキルと用途 |
+| やりたいこと | 呼ぶスキル |
 |---|---|
-| 日々の仕事 `daily-work/` | [work-manager](daily-work/work-manager/SKILL.md) 優先順位と始業・終業、[task-discovery](daily-work/task-discovery/SKILL.md) 自分への依頼の発見、[meeting-follow-up](daily-work/meeting-follow-up/SKILL.md) 会議の準備と決定の反映、[work-session](daily-work/work-session/SKILL.md) 中断・再開・引き継ぎ、[work-journal](daily-work/work-journal/SKILL.md) 貢献と成果の記録 |
-| 作業準備 `setup/` | [project-context](setup/project-context/SKILL.md) 新担当への案件案内、[environment-manager](setup/environment-manager/SKILL.md) 開発環境の設定・修復、[prepare-project-workspace](setup/prepare-project-workspace/SKILL.md) プロジェクト用の資料・検証フックの準備、[prepare-borrowed-computer](setup/prepare-borrowed-computer/SKILL.md) 借用PCでのGitHub CLIと共通ルールの準備 |
-| 変更 `changes/` | [task-preparation](changes/task-preparation/SKILL.md) 着手範囲と完了条件、[debugging](changes/debugging/SKILL.md) 不具合の再現と原因、[change-verification](changes/change-verification/SKILL.md) 受入条件と回帰、[code-review](changes/code-review/SKILL.md) 差分への指摘、[pull-request-manager](changes/pull-request-manager/SKILL.md) PR提出とレビュー対応 |
-| 技術判断 `technical-decisions/` | [structure-understanding](technical-decisions/structure-understanding/SKILL.md) 構造の図解、[technical-research](technical-decisions/technical-research/SKILL.md) 仕様と実装の調査、[impact-analysis](technical-decisions/impact-analysis/SKILL.md) 変更の影響範囲、[design-decision](technical-decisions/design-decision/SKILL.md) 設計案の比較と採用判断 |
-| 共有 `sharing/` | [technical-communication](sharing/technical-communication/SKILL.md) 相手に届ける連絡文、[technical-documentation](sharing/technical-documentation/SKILL.md) 継続利用する手順書・仕様書 |
-| 業務改善 `improvement/` | [workflow-optimization](improvement/workflow-optimization/SKILL.md) 作業の負担と改善効果、[web-tool](improvement/web-tool/SKILL.md) ブラウザーで使う道具の実装・検証、[modern-web-tool](improvement/modern-web-tool/SKILL.md) UIと操作体験の設計 |
-| スキル作成 `skill-authoring/` | [design-agent-skill](skill-authoring/design-agent-skill/SKILL.md) スキルの設計・改修・品質評価 |
+| 新しい案件の目的、開発の入口、最初の確認手順を知りたい | [`$project-context`](setup/project-context/SKILL.md) |
+| 新しい担当者が最初の作業まで進められる案内を整えたい | [`$project-context`](setup/project-context/SKILL.md) |
+| 既存リポジトリに、自分用の指示・資料・検証フックをセットアップしたい | [`$prepare-project-workspace`](setup/prepare-project-workspace/SKILL.md) |
+| 借りたPCに共通ルールを入れ、GitHub CLIを使える状態にしたい | [`$prepare-borrowed-computer`](setup/prepare-borrowed-computer/SKILL.md) |
+| 開発ツールやランタイムを導入したい。今の設定を調べて直したい | [`$environment-manager`](setup/environment-manager/SKILL.md) |
+| 借用PCを返す前に、借りている間に変えた設定を片付けたい | [`$environment-manager`](setup/environment-manager/SKILL.md) |
 
-## Codexから使う
+## 着手・不具合・PR
 
-- 個人で使う場合は、フォルダー一式を `~/.agents/skills/` 配下に置きます。プロジェクト内で使う場合は、そのリポジトリの `.agents/skills/popyson/` にこのスキル集を配置します。
-- 用途別フォルダーの中に各スキルのディレクトリがあります。別の場所へ持っていくときは、`SKILL.md` と同梱の資料やスクリプトをまとめて移します。`modern-web-tool` と `web-tool` は前者が後者を参照するため同じ `improvement/` 内に置きます。
-- 配置したら、対象のプロジェクトでCodexを開き、チャットに `$` を入力してスキル名で探します。フォルダー名を付けず、たとえば `$code-review この差分を見て` と指定します。
+| やりたいこと | 呼ぶスキル |
+|---|---|
+| Issueの背景、着手箇所、完了条件を整理したい | [`$task-preparation`](changes/task-preparation/SKILL.md) |
+| 仕様が変わった、または依頼が撤回されたので、残る作業を整理したい | [`$task-preparation`](changes/task-preparation/SKILL.md) |
+| 不具合を再現し、どの条件・処理で起きるか突き止めたい | [`$debugging`](changes/debugging/SKILL.md) |
+| 失敗したテストやCIの原因を調べたい | [`$debugging`](changes/debugging/SKILL.md) |
+| 修正が受入条件を満たし、既存機能に回帰がないか確認したい | [`$change-verification`](changes/change-verification/SKILL.md) |
+| 自分の差分やPRをレビューして、具体的な問題を指摘してほしい | [`$code-review`](changes/code-review/SKILL.md) |
+| PRを作成・更新したい。レビュー対応、CIや承認の残件を整理したい | [`$pull-request-manager`](changes/pull-request-manager/SKILL.md) |
+| マージ済みのPRについて、公開後に自分が確認することを知りたい | [`$pull-request-manager`](changes/pull-request-manager/SKILL.md) |
+
+## 技術調査・設計判断
+
+| やりたいこと | 呼ぶスキル |
+|---|---|
+| コードやデータの流れを図で把握し、実装の位置までたどりたい | [`$structure-understanding`](technical-decisions/structure-understanding/SKILL.md) |
+| API・ライブラリ・CLIが、対象の版でどう動くか確かめたい | [`$technical-research`](technical-decisions/technical-research/SKILL.md) |
+| 仕様やコードを変えると、どの利用者・処理・データに影響するか知りたい | [`$impact-analysis`](technical-decisions/impact-analysis/SKILL.md) |
+| 実装案を比較し、採用理由と判断が変わる条件を整理したい | [`$design-decision`](technical-decisions/design-decision/SKILL.md) |
+
+## 連絡・文書
+
+| やりたいこと | 呼ぶスキル |
+|---|---|
+| 相手に進捗、障害、予定変更を伝える文面を作りたい | [`$technical-communication`](sharing/technical-communication/SKILL.md) |
+| 他の担当者に技術相談や判断依頼をする文面を作りたい | [`$technical-communication`](sharing/technical-communication/SKILL.md) |
+| 仕様書、設計書、ADR、運用手順を作りたい。実装とずれた箇所を更新したい | [`$technical-documentation`](sharing/technical-documentation/SKILL.md) |
+
+## 業務改善・Webツール
+
+| やりたいこと | 呼ぶスキル |
+|---|---|
+| 毎回の転記・確認・手戻りがどこで起きるか調べ、作業を減らしたい | [`$workflow-optimization`](improvement/workflow-optimization/SKILL.md) |
+| 試した改善を続けるか、実績を見て全件に広げるか決めたい | [`$workflow-optimization`](improvement/workflow-optimization/SKILL.md) |
+| 入力・集計・比較・帳票出力ができるWebツールを作りたい | [`$web-tool`](improvement/web-tool/SKILL.md) |
+| 画面の選択状態や出力のずれを直し、ブラウザーで操作を確かめたい | [`$web-tool`](improvement/web-tool/SKILL.md) |
+| 複数の製品の実例を参考に、画面の見た目や操作感を磨きたい | [`$modern-web-tool`](improvement/modern-web-tool/SKILL.md) |
+
+## スキルの作成・評価
+
+| やりたいこと | 呼ぶスキル |
+|---|---|
+| 繰り返す仕事を、判断基準と手順を備えたスキルにしたい | [`$design-agent-skill`](skill-authoring/design-agent-skill/SKILL.md) |
+| 既存スキルが適切に呼ばれ、使える成果を出すか確かめて改善したい | [`$design-agent-skill`](skill-authoring/design-agent-skill/SKILL.md) |
+
+## 複数のスキルを使うとき
+
+最後に欲しい結果まで伝えます。たとえば「会議の決定が進行中のPRにどう影響するか、修正案まで出して」なら、`$meeting-follow-up` で決定を整理し、`$impact-analysis` で差分と受入条件への影響を確かめます。
+
+## 配置する場所
+
+- 個人で使う場合は `~/.agents/skills/` の配下に置きます。プロジェクトで使う場合は、そのリポジトリの `.agents/skills/popyson/` にスキル集を配置します。
+- 個別に持ち運ぶ場合は `SKILL.md` と同梱の資料・スクリプトをまとめて移します。`modern-web-tool` を使う場合は、参照先の `web-tool` も同じ `improvement/` に置きます。
