@@ -1,72 +1,72 @@
 # Codex 業務スキル早見表
 
-Codexで仕事を頼むとき、場面に合う右列の `$スキル名` を入力し、対象とやってほしいことを続けます。例 `$code-review このブランチの変更で起きそうな問題を指摘して`。
+太字の作業名から探します。Codexには右列の `$スキル名` に続けて依頼を書きます。例 `$code-review この変更で起きそうな問題を指摘して`。
 
-[日々の仕事](#日々の仕事) · [新しい案件とPCの準備](#新しい案件とpcの準備) · [コードの変更・確認・提出](#コードの変更確認提出) · [仕組みを調べる・作り方を決める](#仕組みを調べる作り方を決める) · [連絡・文書](#連絡文書) · [手作業を減らす・Webツールを作る](#手作業を減らすwebツールを作る) · [Codexに仕事の手順を教える](#codexに仕事の手順を教える)
+[日々の仕事](#日々の仕事) · [案件・PCの準備](#案件pcの準備) · [コードの変更・提出](#コードの変更提出) · [仕組みと作り方](#仕組みと作り方) · [連絡・文書](#連絡文書) · [手作業・Webツール](#手作業webツール) · [Codexスキル](#codexスキル)
 
 ## 日々の仕事
 
 | やりたいこと | 呼ぶスキル |
 |---|---|
-| 締切と新しい依頼を見て、今日どの仕事から始めるか決めたい | [`$work-manager`](daily-work/work-manager/SKILL.md) |
-| チャットや作業一覧から、自分が返事・対応すべき依頼を探したい | [`$task-discovery`](daily-work/task-discovery/SKILL.md) |
-| 次の会議までに、前回の約束と今回決めることを整理したい | [`$meeting-follow-up`](daily-work/meeting-follow-up/SKILL.md) |
-| 会議で決まった作業を、チームの作業一覧に登録・更新したい | [`$meeting-follow-up`](daily-work/meeting-follow-up/SKILL.md) |
-| 途中で別の仕事に移るので、変更内容と次にやることを残したい | [`$work-session`](daily-work/work-session/SKILL.md) |
-| 仕事を終える前に、今日残った作業と明日最初にやることを決めたい | [`$work-manager`](daily-work/work-manager/SKILL.md) |
-| 自分がどんな仕事をして、何ができたかを日誌に残したい | [`$work-journal`](daily-work/work-journal/SKILL.md) |
+| **今日の仕事に順番をつける**<br>締切と新しい依頼を見て、まず何をするか決める。 | [`$work-manager`](daily-work/work-manager/SKILL.md) |
+| **自分への依頼を探す**<br>チャットや作業一覧から、返事や対応が必要なものを拾う。 | [`$task-discovery`](daily-work/task-discovery/SKILL.md) |
+| **次の会議に備える**<br>前回の約束と今回決めたいことを整理する。 | [`$meeting-follow-up`](daily-work/meeting-follow-up/SKILL.md) |
+| **会議で決まった作業を登録する**<br>担当と期限を確認し、チームの作業一覧を更新する。 | [`$meeting-follow-up`](daily-work/meeting-follow-up/SKILL.md) |
+| **作業を中断・再開する**<br>変更したことと、次にやることを残しておく。 | [`$work-session`](daily-work/work-session/SKILL.md) |
+| **仕事を終える前に残りを整理する**<br>今日残った仕事と、明日最初にやることを決める。 | [`$work-manager`](daily-work/work-manager/SKILL.md) |
+| **仕事の成果を日誌に書く**<br>自分が何をして、何ができたかを記録する。 | [`$work-journal`](daily-work/work-journal/SKILL.md) |
 
-## 新しい案件とPCの準備
-
-| やりたいこと | 呼ぶスキル |
-|---|---|
-| 新しく入った案件で、何を作っていて、どこから作業を始めるか知りたい | [`$project-context`](setup/project-context/SKILL.md) |
-| 既存のコードに、自分用の開発メモとコミット前の自動チェックを用意したい | [`$prepare-project-workspace`](setup/prepare-project-workspace/SKILL.md) |
-| 借りたPCで、共通の作業ルールと端末からGitHubを使う準備をしたい | [`$prepare-borrowed-computer`](setup/prepare-borrowed-computer/SKILL.md) |
-| 開発に必要なツールを入れたい。すでに入っているツールの設定を直したい | [`$environment-manager`](setup/environment-manager/SKILL.md) |
-| PCを返す前に、自分が借りている間に変えた設定だけ元に戻したい | [`$environment-manager`](setup/environment-manager/SKILL.md) |
-
-## コードの変更・確認・提出
+## 案件・PCの準備
 
 | やりたいこと | 呼ぶスキル |
 |---|---|
-| 実装を始める前に、依頼された変更と、どうなれば完了かを整理したい | [`$task-preparation`](changes/task-preparation/SKILL.md) |
-| 画面が落ちる、テストが失敗するなどの問題を再現して、原因を知りたい | [`$debugging`](changes/debugging/SKILL.md) |
-| 修正した機能が期待どおりに動き、前から使えていた機能も動くか確かめたい | [`$change-verification`](changes/change-verification/SKILL.md) |
-| 提出前のコードを読んで、今回の変更で起きる問題を指摘してほしい | [`$code-review`](changes/code-review/SKILL.md) |
-| GitHubで変更のレビュー依頼（PR）を出したい。提出後の指摘にも対応したい | [`$pull-request-manager`](changes/pull-request-manager/SKILL.md) |
-| レビュー済みの変更を取り込んだ後、本番で何を確かめるか知りたい | [`$pull-request-manager`](changes/pull-request-manager/SKILL.md) |
+| **新しい案件を理解する**<br>何を作っていて、どこから作業を始めるか確認する。 | [`$project-context`](setup/project-context/SKILL.md) |
+| **案件の開発用ファイルをそろえる**<br>自分用の開発メモや、コミット前に動く自動チェックを用意する。 | [`$prepare-project-workspace`](setup/prepare-project-workspace/SKILL.md) |
+| **借りたPCを準備する**<br>作業ルールを入れ、端末からGitHubを使えるようにする。 | [`$prepare-borrowed-computer`](setup/prepare-borrowed-computer/SKILL.md) |
+| **開発ツールを入れる・直す**<br>必要なツールを入れるか、今の設定を調べて直す。 | [`$environment-manager`](setup/environment-manager/SKILL.md) |
+| **PCを返す前に設定を戻す**<br>借りている間に自分が変えた設定だけ元に戻す。 | [`$environment-manager`](setup/environment-manager/SKILL.md) |
 
-## 仕組みを調べる・作り方を決める
+## コードの変更・提出
 
 | やりたいこと | 呼ぶスキル |
 |---|---|
-| 画面の操作からデータの保存まで、どの処理を通るか図で知りたい | [`$structure-understanding`](technical-decisions/structure-understanding/SKILL.md) |
-| 使っているライブラリの版で、設定やコマンドがどう動くか確かめたい | [`$technical-research`](technical-decisions/technical-research/SKILL.md) |
-| データの形式などを変えると、どの画面や処理に影響するか知りたい | [`$impact-analysis`](technical-decisions/impact-analysis/SKILL.md) |
-| 実装方法の候補を比べ、どれを選ぶと何が得られるか知りたい | [`$design-decision`](technical-decisions/design-decision/SKILL.md) |
+| **着手前に作業の範囲を整理する**<br>依頼された変更と、どうなれば完了かを確かめる。 | [`$task-preparation`](changes/task-preparation/SKILL.md) |
+| **不具合の原因を調べる**<br>画面のエラーやテストの失敗を再現し、原因を探す。 | [`$debugging`](changes/debugging/SKILL.md) |
+| **修正後の動作を確かめる**<br>修正した機能と、以前から使えていた機能の両方を試す。 | [`$change-verification`](changes/change-verification/SKILL.md) |
+| **コードをレビューする**<br>提出前の変更を読み、今回の変更で起きる問題を見つける。 | [`$code-review`](changes/code-review/SKILL.md) |
+| **PRを出す・指摘に対応する**<br>GitHubで変更のレビューを依頼し、提出後の指摘に対応する。 | [`$pull-request-manager`](changes/pull-request-manager/SKILL.md) |
+| **公開後に確かめることを整理する**<br>PRの変更を取り込んだあと、本番で見るべき箇所を洗い出す。 | [`$pull-request-manager`](changes/pull-request-manager/SKILL.md) |
+
+## 仕組みと作り方
+
+| やりたいこと | 呼ぶスキル |
+|---|---|
+| **処理の流れを図にする**<br>たとえば画面操作からデータ保存まで、どの処理を通るか図で追う。 | [`$structure-understanding`](technical-decisions/structure-understanding/SKILL.md) |
+| **設定やコマンドの動きを調べる**<br>使っているライブラリの版で、指定した設定が効くか確認する。 | [`$technical-research`](technical-decisions/technical-research/SKILL.md) |
+| **変更の影響を調べる**<br>たとえばデータ形式を変えると、どの画面や処理に影響するか確認する。 | [`$impact-analysis`](technical-decisions/impact-analysis/SKILL.md) |
+| **作り方を比べて決める**<br>実装方法を比べ、選ぶ理由と、どんな条件なら選び直すかを整理する。 | [`$design-decision`](technical-decisions/design-decision/SKILL.md) |
 
 ## 連絡・文書
 
 | やりたいこと | 呼ぶスキル |
 |---|---|
-| 遅れの報告や判断の相談を、相手が次に動ける文面にしたい | [`$technical-communication`](sharing/technical-communication/SKILL.md) |
-| 担当が代わっても作業できるよう、手順書や仕様書を作りたい | [`$technical-documentation`](sharing/technical-documentation/SKILL.md) |
+| **報告や相談の文面を書く**<br>進捗や遅れ、判断してほしいことを相手に伝える。 | [`$technical-communication`](sharing/technical-communication/SKILL.md) |
+| **手順書や仕様書を作る**<br>担当が代わっても、作業の進め方や使い方が分かる文書にする。 | [`$technical-documentation`](sharing/technical-documentation/SKILL.md) |
 
-## 手作業を減らす・Webツールを作る
-
-| やりたいこと | 呼ぶスキル |
-|---|---|
-| 同じ数字を毎日2つの表に入力している。二度入力する手間を減らしたい | [`$workflow-optimization`](improvement/workflow-optimization/SKILL.md) |
-| 試した手順で時間やミスが減ったか確かめ、ほかの担当にも広げるか決めたい | [`$workflow-optimization`](improvement/workflow-optimization/SKILL.md) |
-| ブラウザーでCSVを集計する道具を作りたい。業務画面の操作や出力を直したい | [`$web-tool`](improvement/web-tool/SKILL.md) |
-| 使いやすい製品を参考に、Web画面の見た目や操作を改善したい | [`$modern-web-tool`](improvement/modern-web-tool/SKILL.md) |
-
-## Codexに仕事の手順を教える
+## 手作業・Webツール
 
 | やりたいこと | 呼ぶスキル |
 |---|---|
-| 繰り返す仕事をCodexに任せる手順を作り、実際に使えるか試したい | [`$design-agent-skill`](skill-authoring/design-agent-skill/SKILL.md) |
+| **毎回の手作業を減らす**<br>たとえば毎日同じ数字を2つの表に入力する手間を減らす。 | [`$workflow-optimization`](improvement/workflow-optimization/SKILL.md) |
+| **新しい手順を広げるか決める**<br>試した手順で時間やミスが減ったかを見て、ほかの担当にも使ってもらうか決める。 | [`$workflow-optimization`](improvement/workflow-optimization/SKILL.md) |
+| **業務用のWebツールを作る・直す**<br>たとえばブラウザーでCSVを集計する道具を作る。 | [`$web-tool`](improvement/web-tool/SKILL.md) |
+| **画面を見やすく・使いやすくする**<br>使いやすい製品を参考に、画面の見た目や操作を見直す。 | [`$modern-web-tool`](improvement/modern-web-tool/SKILL.md) |
+
+## Codexスキル
+
+| やりたいこと | 呼ぶスキル |
+|---|---|
+| **Codexに仕事の手順を教える**<br>繰り返す作業用のスキルを作り、実際に使えるか試す。 | [`$design-agent-skill`](skill-authoring/design-agent-skill/SKILL.md) |
 
 ## 複数のスキルを使うとき
 
