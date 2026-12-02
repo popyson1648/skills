@@ -1,4 +1,0 @@
-interface:
-  display_name: "Wan 動画制作パートナー"
-  short_description: "企画・絵コンテ・参照画像からWan動画の生成と修正まで一緒に進める"
-  default_prompt: "$wan-video-workflow を使って、相談しながら20秒の動画を企画から作ってください。"
