@@ -1,0 +1,4 @@
+interface:
+  display_name: "担当技術の学習"
+  short_description: "担当タスクから逆算し、プロジェクトのコードを教材に演習と理解度の確認を回す"
+  default_prompt: "$learning-support で、来週の改修までにこのプロジェクトで使っているフレームワークを最低限わかるようにしたい。1日1時間で計画して。"

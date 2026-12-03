@@ -1,0 +1,4 @@
+interface:
+  display_name: "関係者と期待の把握"
+  short_description: "関係者の決定権と評価の観点を根拠付きで整理し、期待とのずれや約束の状況を確かめる"
+  default_prompt: "$stakeholder-understanding で、このSlackと議事録から関係者の役割と委託先の期待を整理し、自分の動き方とのずれを指摘して。"

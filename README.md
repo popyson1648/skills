@@ -2,7 +2,7 @@
 
 太字の作業名から探します。Codexでは右列の `$スキル名` に続けて依頼を書きます。例 `$code-review この変更で起きそうな問題を指摘して`。
 
-[日々の仕事](#日々の仕事) · [案件・PCの準備](#案件pcの準備) · [コードの変更・提出](#コードの変更提出) · [仕組みと作り方](#仕組みと作り方) · [連絡・文書](#連絡文書) · [手作業・Webツール](#手作業webツール) · [Codexスキル](#codexスキル)
+[日々の仕事](#日々の仕事) · [案件・PCの準備](#案件pcの準備) · [プロジェクトへの参画](#プロジェクトへの参画) · [コードの変更・提出](#コードの変更提出) · [仕組みと作り方](#仕組みと作り方) · [連絡・文書](#連絡文書) · [手作業・Webツール](#手作業webツール) · [Codexスキル](#codexスキル)
 
 ## 日々の仕事
 
@@ -25,6 +25,20 @@
 | **借りたPCを準備する**<br/>共通ルールを入れ、端末からGitHubを使える状態にする | [`$prepare-borrowed-computer`](setup/prepare-borrowed-computer/SKILL.md) |
 | **開発ツールを入れる・直す**<br/>必要なツールを入れる、今の設定を直す | [`$environment-manager`](setup/environment-manager/SKILL.md) |
 | **PCを返す前に設定を戻す**<br/>自分が借りている間に変えた設定だけ | [`$environment-manager`](setup/environment-manager/SKILL.md) |
+| **担当する機能を持ち続ける**<br/>仕様・障害・既知の課題・関係者の地図を作って更新 | [`$project-context`](setup/project-context/SKILL.md) |
+
+## プロジェクトへの参画
+
+| やりたいこと | 呼ぶスキル |
+|---|---|
+| **先輩の判断基準を身につける**<br/>過去に送ったメッセージから逆算し、先輩に確かめる | [`$feedback-learning`](project-onboarding/feedback-learning/SKILL.md) |
+| **受けた指摘をその場で残す**<br/>「遅れそうなら分かった時点で言え」と言われた | [`$feedback-learning`](project-onboarding/feedback-learning/SKILL.md) |
+| **関係者と期待をつかむ**<br/>誰が決め、委託先が何を重視しているか | [`$stakeholder-understanding`](project-onboarding/stakeholder-understanding/SKILL.md) |
+| **プロダクトと事業を理解する**<br/>顧客、収益、方針、業務用語と実装の対応 | [`$product-understanding`](project-onboarding/product-understanding/SKILL.md) |
+| **担当に必要な技術を学ぶ**<br/>プロジェクトのコードを教材に、演習と理解度の確認 | [`$learning-support`](project-onboarding/learning-support/SKILL.md) |
+| **工数と完了時期を見積もる**<br/>前提と幅の付いた見通しを委託先に伝える | [`$effort-estimation`](project-onboarding/effort-estimation/SKILL.md) |
+| **既存のやり方に沿って実装する**<br/>既存の書き方に合わせ、範囲を絞ってテストまで | [`$implementation`](project-onboarding/implementation/SKILL.md) |
+| **頼まれた外の問題や改善点を見つける**<br/>担当領域の潜在的な不具合と改善案を提案にまとめる | [`$improvement-discovery`](project-onboarding/improvement-discovery/SKILL.md) |
 
 ## コードの変更・提出
 
@@ -33,7 +47,7 @@
 | **着手前に作業の範囲を整理する**<br/>何を変え、どうなれば完了か | [`$task-preparation`](changes/task-preparation/SKILL.md) |
 | **不具合の原因を調べる**<br/>画面のエラーやテストの失敗を再現 | [`$debugging`](changes/debugging/SKILL.md) |
 | **修正後の動作を確かめる**<br/>直した機能と、前から使えていた機能を試す | [`$change-verification`](changes/change-verification/SKILL.md) |
-| **コードをレビューする**<br/>提出前の変更を読んで問題を指摘 | [`$code-review`](changes/code-review/SKILL.md) |
+| **コードをレビューする**<br/>提出前の変更を読んで、認可の漏れやN+1なども含めて問題を指摘 | [`$code-review`](changes/code-review/SKILL.md) |
 | **PRを出す・指摘に対応する**<br/>GitHubで変更のレビューを依頼 | [`$pull-request-manager`](changes/pull-request-manager/SKILL.md) |
 | **公開後に確かめることを整理する**<br/>変更を取り込んだあと、本番で何を見るか | [`$pull-request-manager`](changes/pull-request-manager/SKILL.md) |
 

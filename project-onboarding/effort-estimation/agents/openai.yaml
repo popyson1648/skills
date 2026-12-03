@@ -1,0 +1,4 @@
+interface:
+  display_name: "工数と完了時期の見積もり"
+  short_description: "受入条件から作業を分け、前提と幅の付いた見通しを出し、ずれたら見積もり直す"
+  default_prompt: "$effort-estimation で、このIssueの作業を分解して工数の幅と前提を出し、委託先に伝える見通しの文案も作って。"

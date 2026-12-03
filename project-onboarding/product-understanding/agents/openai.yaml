@@ -1,0 +1,4 @@
+interface:
+  display_name: "プロダクトと事業の理解"
+  short_description: "顧客、収益、方針、ドメイン用語と実装の対応を、出典と確度付きでまとめる"
+  default_prompt: "$product-understanding で、このプロダクトの顧客と提供価値、今の重点課題、法務用語と実装の対応を整理して。"

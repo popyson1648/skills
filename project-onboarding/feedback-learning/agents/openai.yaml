@@ -1,0 +1,4 @@
+interface:
+  display_name: "先輩の判断基準の吸収"
+  short_description: "過去のメッセージや受けた指摘から判断基準を取り出し、確度付きで残して次の作業に使う"
+  default_prompt: "$feedback-learning で、これまで委託先に送ったメッセージから先輩の判断基準を逆算し、先輩に確認する質問もまとめて。"

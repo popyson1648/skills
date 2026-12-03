@@ -1,0 +1,4 @@
+interface:
+  display_name: "改善機会の発見と提案"
+  short_description: "担当領域の潜在的な問題と改善機会を根拠付きで見つけ、効果と費用で優先度を付けて提案する"
+  default_prompt: "$improvement-discovery で、自分が担当している要約機能の周辺から潜在的な不具合と改善できる点を探し、委託先に出せる提案にまとめて。"

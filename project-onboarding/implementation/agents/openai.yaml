@@ -1,0 +1,4 @@
+interface:
+  display_name: "既存のやり方に沿った実装"
+  short_description: "既存の書き方と合意に合わせ、範囲を絞った小さな変更として実装し、テストの結果まで示す"
+  default_prompt: "$implementation で、この Issue の受入条件どおりに実装して。既存の書き方に合わせて、テストも足して。"
